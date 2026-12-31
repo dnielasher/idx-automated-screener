@@ -1,5 +1,6 @@
 Ticker,Close Price,RSI,EMA 200,Signal
-ASII.JK,5500,48.5,5366,BUY (Trend + Discount)
-ICBP.JK,7025,54.29,6966,BUY (Trend + Discount)
-INDF.JK,7275,51.26,6803,BUY (Trend + Discount)
-ADRO.JK,2230,40.31,2197,BUY (Trend + Discount)
+ASII.JK,5525,49.69,5366,BUY (Trend + Discount)
+ICBP.JK,6975,51.98,6967,BUY (Trend + Discount)
+INDF.JK,7275,51.26,6809,BUY (Trend + Discount)
+ADRO.JK,2260,44.31,2200,BUY (Trend + Discount)
+PTBA.JK,2780,34.53,2772,BUY (Trend + Discount)
